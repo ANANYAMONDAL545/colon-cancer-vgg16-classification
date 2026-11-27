@@ -13,7 +13,7 @@ A frozen VGG16 base model is used as a feature extractor, followed by a softmax 
 - **Image size:** 144 × 144
 - **Dataset split:** 80% training, 10% validation, and 10% testing (7,999 / 1,000 / 1,000)
 - **Source:** LC25000 (Borkowski et al., 2019), colon subset. See [References](#references).
-- The dataset was provided for the course. The copy used here has one fewer `colon_aca` image than the original LC25000 colon set (5,000 per class). Image files are not included in this repository because of their size.
+- The dataset was provided for the course. The copy used here has one fewer `colon_aca` image than the original LC25000 colon set (5,000 per class). Image files are not included in this repository because of their size. 
   
 ## Model Architecture
 
