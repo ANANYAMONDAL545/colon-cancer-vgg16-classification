@@ -9,13 +9,12 @@ A frozen VGG16 base model is used as a feature extractor, followed by a softmax 
 ## Dataset
 
 - **Classes:** `colon_aca` (colon adenocarcinoma) and `colon_bnt` (benign colonic tissue)
-- **Total images:** 10,000 (5,000 images per class)
+- **Total images:** 9,999 (4,999 `colon_aca` + 5,000 `colon_bnt`)
 - **Image size:** 144 × 144
-- **Dataset split:** 80% training, 10% validation, and 10% testing
-- The dataset was provided for the course. Image files are not included in this repository because of their size.
-
-**Dataset citation:** The exact original dataset name and source URL were not included in the project information shared with me. Add the official source/citation supplied by your instructor if required. Do not cite LC25000 unless you have confirmed that this is the dataset used.
-
+- **Dataset split:** 80% training, 10% validation, and 10% testing (7,999 / 1,000 / 1,000)
+- **Source:** LC25000 (Borkowski et al., 2019), colon subset. See [References](#references).
+- The dataset was provided for the course. The copy used here has one fewer `colon_aca` image than the original LC25000 colon set (5,000 per class). Image files are not included in this repository because of their size.
+  
 ## Model Architecture
 
 The model pipeline described in the project is:
