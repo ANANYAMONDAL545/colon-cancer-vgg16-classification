@@ -127,5 +127,6 @@ Borkowski AA, Bui MM, Thomas LB, Wilson CP, DeLand LA, Mastorides SM. Lung and C
 https://arxiv.org/abs/1912.12142
 
 This project uses the two colon tissue classes: colon adenocarcinoma (colon_aca) and benign colonic tissue (colon_bnt).
+
 2. **VGG16:** Simonyan, K. and Zisserman, A. *Very Deep Convolutional Networks for Large-Scale Image Recognition*. arXiv:1409.1556, 2014. https://arxiv.org/abs/1409.1556
 3. **TensorFlow/Keras VGG16 documentation:** https://www.tensorflow.org/api_docs/python/tf/keras/applications/VGG16
