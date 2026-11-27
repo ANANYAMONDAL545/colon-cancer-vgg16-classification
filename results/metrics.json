@@ -1,0 +1,22 @@
+{
+  "dataset_dir": "C:\\college_project_7sem\\Colon_Cancer_dataset-20261127T123359Z-1-001\\Colon_Cancer_dataset",
+  "classes": [
+    "colon_aca",
+    "colon_bnt"
+  ],
+  "images": {
+    "train": 7999,
+    "val": 1000,
+    "test": 1000
+  },
+  "image_size": [
+    144,
+    144
+  ],
+  "epochs_run": 10,
+  "test_loss": 0.0007111779414117336,
+  "test_accuracy": 0.9990000128746033,
+  "auc": {
+    "colon_bnt": 1.0
+  }
+}

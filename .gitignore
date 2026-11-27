@@ -1,0 +1,17 @@
+# Python / environment
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dataset images (not uploaded, too large)
+*.jpeg
+*.jpg
+*.zip
+colon_image_sets/
+lung_colon_image_set/
+dataset/
+
+# Large model files (the small result plots in results/ are kept)
+results/*.keras
+*.h5

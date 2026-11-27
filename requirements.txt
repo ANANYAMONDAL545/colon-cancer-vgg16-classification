@@ -1,0 +1,6 @@
+tensorflow>=2.10,<2.16
+numpy<2
+scikit-learn
+matplotlib
+pillow
+jupyter
